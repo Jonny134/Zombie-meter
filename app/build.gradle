@@ -1,0 +1,2 @@
+plugins { id 'com.android.application' }
+android { namespace 'hu.zombiemeter'; compileSdk 35; defaultConfig { applicationId 'hu.zombiemeter'; minSdk 29; targetSdk 34; versionCode 1; versionName '0.1' } }
